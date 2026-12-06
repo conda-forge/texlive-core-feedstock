@@ -39,7 +39,7 @@ mpfr:
 pixman:
 - '0'
 poppler:
-- '26.11'
+- '26.12'
 target_platform:
 - linux-64
 zip_keys:
