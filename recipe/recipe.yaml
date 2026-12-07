@@ -13,6 +13,7 @@ source:
 
 build:
   number: 4
+  skip: osx and x86_64
   script:
     interpreter: nu
     file: build.nu
