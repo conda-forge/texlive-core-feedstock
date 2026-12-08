@@ -38,8 +38,6 @@ mpfr:
 - '4'
 pixman:
 - '0'
-poppler:
-- '26.11'
 target_platform:
 - osx-arm64
 zip_keys:
