@@ -15,7 +15,7 @@ glib:
 gmp:
 - '6'
 icu:
-- '78'
+- '79'
 libpng:
 - '1.6'
 m2w64_c_compiler:
